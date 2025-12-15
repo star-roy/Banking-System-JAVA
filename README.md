@@ -4,7 +4,7 @@ A console-based Banking System application built in Java, demonstrating core Obj
 
 ## 🎯 Project Overview
 
-This project implements a fully functional banking system with support for multiple account types, transaction management, and interactive user operations. It's designed to showcase clean, reusable, and scalable code architecture suitable for a BTech CSE student portfolio.
+This project implements a fully functional banking system with support for multiple account types, transaction management, and interactive user operations. It's designed to showcase clean, reusable, and scalable code architecture.
 
 ## 🛠️ Tech Stack
 
@@ -96,7 +96,7 @@ Banking System/
 
 1. **Navigate to the project directory**
    ```bash
-   cd "d:\VISUALSTD\Banking System"
+   cd "d:\FILE_NAME\Banking System"
    ```
 
 2. **Compile the Java files**
@@ -137,15 +137,6 @@ Banking System/
 ║  0. Exit                                              ║
 ╚═══════════════════════════════════════════════════════╝
 ```
-
-## 💡 Key Highlights for CV
-
-- **Clean Code Architecture**: Well-organized package structure and separation of concerns
-- **Design Patterns**: Repository pattern for account management
-- **Error Handling**: Comprehensive input validation and exception handling
-- **Real-world Application**: Implements actual banking business rules
-- **Scalability**: Easy to extend with new account types or features
-- **Documentation**: Well-commented code with clear explanations
 
 ## 📝 Sample Operations
 
@@ -196,18 +187,10 @@ This project demonstrates:
 - Business logic implementation
 - Code organization and project structure
 
-## 📧 Contact
 
-**[Your Name]**
-- BTech CSE Student
-- Final Year
-- [Your Email]
-- [Your LinkedIn]
 
 ## 📄 License
 
 This project is created for educational purposes as part of BTech CSE curriculum.
 
 ---
-
-**Note**: This project showcases intermediate-level Java programming skills with emphasis on Object-Oriented Design, making it perfect for inclusion in a student portfolio or CV.
